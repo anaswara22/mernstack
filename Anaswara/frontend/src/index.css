@@ -1,0 +1,133 @@
+/* === BASE RESETS === */
+body {
+  margin: 0;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: all 0.3s ease;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* === LIGHT THEME VARIABLES === */
+:root {
+  --bg: #f7f9fc;
+  --card-bg: #ffffff;
+  --primary: #6f42c1;
+  --secondary: #0d6efd;
+  --text: #212529;
+  --muted-text: #6c757d;
+  --table-header: #e9ecef;
+}
+
+/* === DARK THEME VARIABLES === */
+.dark-mode {
+  --bg: #1a1d24;
+  --card-bg: #2a2e38;
+  --primary: #bb86fc;
+  --secondary: #64b5f6;
+  --text: #f8f9fa;
+  --muted-text: #b0b3b8;
+  --table-header: #343a40;
+}
+
+/* === GLOBAL ELEMENTS === */
+h1, h4, h5 {
+  color: var(--primary);
+}
+
+.navbar {
+  margin-bottom: 30px;
+}
+
+.table thead {
+  background-color: var(--table-header);
+  font-weight: 600;
+}
+
+input.form-control,
+select.form-select {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+input::placeholder {
+  color: var(--muted-text);
+}
+
+/* === CARD STYLING === */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* === BUTTONS === */
+.btn {
+  border-radius: 10px !important;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #5a33a5;
+}
+
+.btn-custom-edit {
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+}
+
+.btn-custom-edit:hover {
+  background-color: #5a33a5;
+}
+
+/* === MODAL STYLING === */
+.modal-content {
+  border-radius: 16px;
+  background-color: var(--card-bg);
+  transition: background 0.3s ease;
+}
+
+.modal-backdrop .bg-white {
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9);
+    opacity: 0.5;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* === TRANSITIONS === */
+body, .card, .table, .btn {
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
